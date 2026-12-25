@@ -1,0 +1,5 @@
+# Assemblages utilises par le mini-projet CyaPHAii.
+# Colonnes : nom_court<TAB>accession<TAB>commentaire
+synechocystis	GCF_000009725.1	Synechocystis sp. PCC 6803 - reference positive (voie PHB caracterisee)
+synechococcus	GCF_000012525.1	Synechococcus elongatus PCC 7942 - statut PHA a verifier
+arthrospira	GCF_026000695.1	Limnospira (Arthrospira) platensis NIES-39 - PhaC classe III caracterisee
