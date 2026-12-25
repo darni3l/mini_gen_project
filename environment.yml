@@ -1,0 +1,12 @@
+name: genomics
+channels:
+  - conda-forge
+  - bioconda
+dependencies:
+  - python=3.12
+  - ncbi-datasets-cli   # telechargement des genomes depuis le NCBI
+  - blast               # makeblastdb, blastp, blastn, tblastn
+  - biopython           # parsing FASTA / GenBank / GFF
+  - pandas              # tableaux de resultats
+  - seqkit              # manipulation rapide de FASTA en ligne de commande
+  - unzip                # decompression des archives NCBI

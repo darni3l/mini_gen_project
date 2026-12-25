@@ -1,0 +1,19 @@
+# Donnees brutes : re-telechargeables avec scripts/download_genomes.sh.
+# Un depot git n'est pas fait pour stocker des genomes.
+data/raw/
+blastdb/
+*.zip
+
+# Sorties d'analyse volumineuses
+results/*.tsv
+results/*.faa
+results/*.fna
+
+# Python
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# Environnements locaux
+.conda/
+env/
