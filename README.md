@@ -83,12 +83,26 @@ environment.yml  dépendances conda
 Séquences de référence de *Synechocystis* sp. PCC 6803, point de départ des
 recherches d'homologues :
 
-| Gène | Locus tag | Fonction |
-| --- | --- | --- |
-| `phaA` | slr1993 | β-cétothiolase |
-| `phaB` | slr1994 | Acétoacétyl-CoA réductase (NADPH) |
-| `phaC` | slr1829 | PHA synthase, sous-unité catalytique (classe III) |
-| `phaE` | slr1830 | PHA synthase, seconde sous-unité |
+| Gène | Locus tag historique | Locus tag RefSeq | Protéine | Fonction |
+| --- | --- | --- | --- | --- |
+| `phaE` | slr1829 | SGL_RS06265 | WP_010872059.1 | PHA synthase, seconde sous-unité (classe III) |
+| `phaC` | slr1830 | SGL_RS06270 | WP_041425936.1 | PHA synthase, sous-unité catalytique |
+| `phaA` | slr1993 | SGL_RS08620 | WP_223211359.1 | β-cétothiolase |
+| `phaB` | slr1994 | SGL_RS08625 | WP_010872512.1 | Acétoacétyl-CoA réductase (NADPH) |
 
-Les synthases de classe III ne sont actives qu'en association PhaC-PhaE, d'où la
+Les synthases de classe III ne sont actives qu'en association PhaE-PhaC, d'où la
 nécessité de chercher les deux.
+
+Les gènes forment deux paires adjacentes à deux endroits distincts du
+chromosome, et non un opéron unique : `slr1829`-`slr1830` d'un côté,
+`slr1993`-`slr1994` de l'autre. Cette synténie partielle est un signal utile
+pour juger de la crédibilité d'un candidat chez une autre souche.
+
+### Attention aux identifiants
+
+RefSeq a renuméroté les gènes de *Synechocystis*. Les identifiants historiques
+attribués par Kazusa (`slrXXXX`, `sllXXXX`), ceux qu'emploie toute la
+littérature, se trouvent dans le qualifier `old_locus_tag` du fichier GenBank,
+tandis que `locus_tag` porte les identifiants NCBI (`SGL_RS...`). Une recherche
+qui n'interroge que `locus_tag` ne trouvera donc aucun gène cité dans un
+article. Tout tableau de résultats doit porter les deux.
